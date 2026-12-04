@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/eericstephh?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-3-1f2328?style=flat-square&logo=github"/></a>
+  <a href="https://github.com/eericstephh?tab=repositories"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-eericstephh-1f2328?style=flat-square&logo=github"/></a>
   <img alt="Focus" src="https://img.shields.io/badge/Focus-Local--first%20AI-b3261e?style=flat-square"/>
   <img alt="Platforms" src="https://img.shields.io/badge/Platforms-Windows%20%C2%B7%20Android-2f6f4e?style=flat-square"/>
 </p>
