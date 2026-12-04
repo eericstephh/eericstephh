@@ -24,6 +24,7 @@ I build **local-first, AI-powered software**: desktop tools, Android apps and ga
 | **[omletAI](https://github.com/eericstephh/omletAI)** | AI-powered video editor for Android — timeline editing built on Media3 | Kotlin · Jetpack Compose · Media3 |
 | **[SmartSort](https://github.com/eericstephh/SmartSort)** | Local-first Windows download organizer — sorts by date and file type, with undo and Chrome/Edge integration. No telemetry. | Python · PySide6 · SQLite |
 | **[invoice-extract](https://github.com/eericstephh/invoice-extract)** | Offline-first invoice extraction for desktop — local AI OCR, validation, archive, analytics and exports | Kotlin · local OCR |
+| **[sekiro-co-op-zero](https://github.com/eericstephh/sekiro-co-op-zero)** | Windows launcher for Sekiro co-op — auto mod install, ZeroTier host discovery, cracked-build support | C# · .NET 8 · WPF |
 
 ### Principles
 
@@ -55,6 +56,7 @@ I build **local-first, AI-powered software**: desktop tools, Android apps and ga
 | **[omletAI](https://github.com/eericstephh/omletAI)** | ویرایشگر ویدئوی اندروید با هوش مصنوعی؛ ویرایش تایم‌لاین روی Media3 | Kotlin · Jetpack Compose · Media3 |
 | **[SmartSort](https://github.com/eericstephh/SmartSort)** | مرتب‌کنندهٔ دانلودهای ویندوز به‌صورت محلی؛ دسته‌بندی بر اساس تاریخ و نوع فایل، با قابلیت بازگردانی و اتصال به Chrome/Edge. بدون هیچ ردیابی. | Python · PySide6 · SQLite |
 | **[invoice-extract](https://github.com/eericstephh/invoice-extract)** | استخراج فاکتور روی دسکتاپ به‌صورت آفلاین؛ OCR محلی، اعتبارسنجی، بایگانی، تحلیل و خروجی | Kotlin · OCR محلی |
+| **[sekiro-co-op-zero](https://github.com/eericstephh/sekiro-co-op-zero)** | لانچر ویندوز برای بازی co-op سکیرو؛ نصب خودکار ماد، پیدا کردن هاست روی ZeroTier، پشتیبانی نسخهٔ کرک‌شده | C# · .NET 8 · WPF |
 
 ### اصول کار
 
